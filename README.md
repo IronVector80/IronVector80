@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hello there, I'm IronVector80 🧪
 
-<!--
-**IronVector80/IronVector80** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer engineering student who loves surfing
 
-Here are some ideas to get you started:
+I'm a computer engineering student. Small tools, big plans.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Right now
+
+- 📚 Learning Lua and Python
+- 🔨 Building a browser extension
+- 📍 Around Utrecht Netherlands
+
+## Who am I
+
+- 🎯 Interested in self-hosting and web performance
+- ⚡ Never far from cats
+
+## Toolbox
+
+- R
+- Zig
+- SQL & PostgreSQL
+- C
+- Swift
+
+## Languages
+
+- Native Thai, learning Danish
